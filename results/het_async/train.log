@@ -1,0 +1,23 @@
+~/Phase2/code/hetero_bench.py:54: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  seg.load_state_dict(torch.load(p, map_location=dev))
+~/Phase2/code/hetero_bench.py:61: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  pol.load_state_dict(torch.load(p, map_location=dev))
+{
+ "sync": {
+  "period_p50_ms": 20.0,
+  "period_p95_ms": 20.01,
+  "period_max_ms": 20.23,
+  "missed_ticks": 36,
+  "starved_ticks": 0,
+  "ticks": 2995
+ },
+ "async": {
+  "period_p50_ms": 20.0,
+  "period_p95_ms": 20.08,
+  "period_max_ms": 20.22,
+  "missed_ticks": 0,
+  "starved_ticks": 21,
+  "ticks": 2995
+ }
+}
+RESULT het_async: measurement_ok=1.0 status=ok 

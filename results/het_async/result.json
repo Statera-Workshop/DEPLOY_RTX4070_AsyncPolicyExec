@@ -1,0 +1,49 @@
+{
+  "model": "het_async",
+  "group": "HET",
+  "stage": "S-run",
+  "metric": "measurement_ok",
+  "value": 1.0,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 1.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 14:48:05",
+  "extra": {
+    "item": "Asynchronous_Policy_Execution",
+    "weights": {
+      "det": "base_fp32",
+      "seg": "seg_fastscnn",
+      "pol": "pol_flow"
+    },
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "results": {
+      "sync": {
+        "period_p50_ms": 20.0,
+        "period_p95_ms": 20.01,
+        "period_max_ms": 20.23,
+        "missed_ticks": 36,
+        "starved_ticks": 0,
+        "ticks": 2995
+      },
+      "async": {
+        "period_p50_ms": 20.0,
+        "period_p95_ms": 20.08,
+        "period_max_ms": 20.22,
+        "missed_ticks": 0,
+        "starved_ticks": 21,
+        "ticks": 2995
+      }
+    },
+    "note": "RTX 4070 Laptop harness check, not a target-device (Orin / Thor / Edge PC) result",
+    "peak_vram_gb": 2.22,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.034,
+  "end": "2026-12-17 14:50:06"
+}
